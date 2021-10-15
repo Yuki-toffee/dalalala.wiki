@@ -1,0 +1,1 @@
+[48](https://pb.nichi.co/shy-fix-finger)
