@@ -9,6 +9,8 @@
 ##PERSONA TEMPLATE
 --
 [PERSONA TEMPLATE](https://github.com/Yuki-toffee/dalalala/blob/main/PERSONA%20TEMPLATE.docx)
+[PERSONA TEMPLATE](https://github.com/Yuki-toffee/dalalala/blob/main/Leah%20PERSONA%20TEMPLATE%20angle.docx)
+[PERSONA TEMPLATE](https://github.com/Yuki-toffee/dalalala/blob/main/miya.docx)
 
 ##risk_register
 --
