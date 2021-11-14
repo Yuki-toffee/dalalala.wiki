@@ -1,6 +1,6 @@
 gantt chart
 --
-[gantt chart](https://github.com/Yuki-toffee/dalalala/blob/main/Agile%20Gantt%20chart(by%20group%2048).xlsx)
+[gantt chart](https://github.com/Yuki-toffee/dalalala/blob/main/Agile%20Gantt%20chart%20(group%2048).xlsx)
 
 Meeting report
 --
