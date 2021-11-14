@@ -30,7 +30,7 @@ iteration2
 
 iteration3
 --
-[iteration3](https://github.com/Yuki-toffee/dalalala/blob/main/Iteration3.docx)
+[iteration3](https://github.com/Yuki-toffee/dalalala/blob/main/literation3-G48.docx)
 
 resource_needs
 --
