@@ -9,8 +9,8 @@ Meeting report
 PERSONA TEMPLATE
 --
 [PERSONA TEMPLATE1](https://github.com/Yuki-toffee/dalalala/blob/main/PERSONA%20TEMPLATE.docx)
-[PERSONA TEMPLATE2](https://github.com/Yuki-toffee/dalalala/blob/main/Leah%20PERSONA%20TEMPLATE%20angle.docx)
-[PERSONA TEMPLATE3](https://github.com/Yuki-toffee/dalalala/blob/main/miya.docx)
+[PERSONA TEMPLATE2](https://github.com/Yuki-toffee/dalalala/blob/main/miya.docx)
+[PERSONA TEMPLATE3](https://github.com/Yuki-toffee/dalalala/blob/main/Leah%20PERSONA%20TEMPLATE%20angle.docx)
 
 risk_register
 --
@@ -26,7 +26,7 @@ user acceptance test
 
 iteration2
 --
-[iteration2](https://github.com/Yuki-toffee/dalalala/blob/main/%E6%80%BB%E7%BB%93.docx)
+[iteration2](https://github.com/Yuki-toffee/dalalala/blob/main/iteration222(1).docx)
 
 iteration3
 --
